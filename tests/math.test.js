@@ -2,7 +2,8 @@ const {
     add,
     subtract,
     calculateDiscount,
-    multiply
+    multiply,
+    modulo
 } = require("../src/math");
 
 describe("Math utilities", () => {
@@ -27,5 +28,9 @@ describe("Math utilities", () => {
 
     test("multiply two numbers", () => {
         expect(multiply(10, 2)).toBe(20);
+    });
+
+    test("modulo two numbers", () => {
+        expect(modulo(10, 3)).toBe(1);
     });
 });
